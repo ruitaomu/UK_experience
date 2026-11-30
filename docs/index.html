@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UK City Experience · 英国城市文旅生活平台（原型）</title>
+<meta name="description" content="UK City Experience 可点击原型：伦敦活动报名、现场打卡核销、景点探索与文创商城。Clickable prototype — sample data only.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#13233f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="UK City">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<div id="stage">
+  <aside id="aside" aria-label="Demo guide"></aside>
+  <div id="device">
+    <div id="netbar" role="status" hidden></div>
+    <main id="view" class="view"></main>
+    <div id="foot" hidden></div>
+    <nav id="tabbar" aria-label="Primary"></nav>
+    <button id="demo-fab" data-act="demoPanel" aria-label="Demo controls">演示</button>
+    <div id="consent" role="region" aria-label="Cookies" hidden></div>
+    <div id="toasts" aria-live="polite"></div>
+    <div id="sheet" hidden></div>
+  </div>
+</div>
+<noscript><p style="color:#fff;padding:24px;font-family:sans-serif">This prototype needs JavaScript. 本原型需要启用 JavaScript。</p></noscript>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/views-main.js"></script>
+<script src="assets/js/views-shop.js"></script>
+<script src="assets/js/views-me.js"></script>
+<script src="assets/js/views-plus.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
