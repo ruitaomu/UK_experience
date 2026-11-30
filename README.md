@@ -17,6 +17,13 @@ cd docs && python3 -m http.server 8080   # 然后访问 http://localhost:8080
 - 界面右侧的「演示」按钮可模拟断网、礼品库存耗尽、关闭商城入口、版本更新、推送，并可重置数据。
 - 状态保存在浏览器 localStorage，不会上传任何数据。
 
+## 管理后台（PC 端）
+
+独立的后台管理界面原型位于 [`docs/admin/`](docs/admin/)，供运营人员在 PC 浏览器上管理活动、景点、打卡核销与商品，与手机端页面完全分开（不共用代码与数据）。
+
+- 访问：`http://localhost:8080/admin/`
+- 功能说明文档：[`docs/admin/README.md`](docs/admin/README.md)
+
 ## 覆盖范围
 
 | 优先级 | 流程 |
@@ -36,4 +43,5 @@ docs/
   assets/js/data.js        示例数据
   assets/js/views-*.js     各页面
   assets/js/app.js         启动、演示面板、PWA 注册
+  admin/                   PC 端管理后台（独立应用）及功能说明文档
 ```

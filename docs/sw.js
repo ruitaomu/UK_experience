@@ -9,7 +9,9 @@ self.addEventListener('activate', (e) => {
 });
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
+  // The PC admin console under admin/ is a separate app and is never cached by the visitor PWA.
+  if (req.method !== 'GET' || url.origin !== location.origin || url.pathname.includes('/admin/')) return;
   e.respondWith(
     fetch(req, { cache: 'no-cache' }).then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
